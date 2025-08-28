@@ -106,7 +106,10 @@ const FoundersPage = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-white via-blue-50/30 to-purple-50/30">
+    <div className="relative min-h-screen overflow-hidden bg-gradient-to-br from-sky-50 via-rose-50 to-fuchsia-50">
+      {/* Decorative background accents for vibrancy */}
+      <span className="pointer-events-none absolute -top-24 -left-24 h-72 w-72 rounded-full bg-gradient-to-br from-sky-300/40 via-sky-200/30 to-transparent blur-3xl" />
+      <span className="pointer-events-none absolute -bottom-24 -right-24 h-80 w-80 rounded-full bg-gradient-to-tr from-rose-300/40 via-fuchsia-200/30 to-transparent blur-3xl" />
       {/* Hero Section */}
       <section className="pt-20 pb-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -117,7 +120,7 @@ const FoundersPage = () => {
             transition={{ duration: 0.8 }}
           >
             <motion.div
-              className="inline-flex items-center gap-3 bg-blue-100 text-blue-700 px-6 py-3 rounded-full text-sm lg:text-base font-medium shadow-sm mb-8"
+              className="inline-flex items-center gap-3 bg-sky-100 text-sky-700 px-6 py-3 rounded-full text-sm lg:text-base font-medium shadow-sm mb-8"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
@@ -133,7 +136,7 @@ const FoundersPage = () => {
               transition={{ duration: 0.8, delay: 0.3 }}
             >
               The{" "}
-              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#f8845b] to-[#9f6b99]">
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-500 to-fuchsia-600">
                 passionate minds
               </span>{" "}
               behind Nestloop
@@ -166,8 +169,8 @@ const FoundersPage = () => {
                 className="text-center"
               >
                 <div className="bg-white rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow">
-                  <div className="w-12 h-12 bg-gradient-to-br from-[#f8845b]/20 to-[#9f6b99]/20 rounded-full flex items-center justify-center mx-auto mb-4">
-                    <stat.icon className="w-6 h-6 text-[#f8845b]" />
+                  <div className="w-12 h-12 bg-gradient-to-br from-amber-200/60 to-fuchsia-200/60 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <stat.icon className="w-6 h-6 text-amber-500" />
                   </div>
                   <div className="text-3xl font-bold text-[#2a2d34] mb-2">
                     {stat.number}
@@ -206,7 +209,7 @@ const FoundersPage = () => {
                 >
                   <div className="relative">
                     {/* Square Image Container - Responsive sizing */}
-                    <div className="w-72 h-72 sm:w-80 sm:h-80 md:w-96 md:h-96 lg:w-[500px] lg:h-[500px] bg-gradient-to-br from-[#f8845b]/20 to-[#9f6b99]/20 rounded-3xl overflow-hidden shadow-lg">
+                    <div className="w-72 h-72 sm:w-80 sm:h-80 md:w-96 md:h-96 lg:w-[500px] lg:h-[500px] bg-gradient-to-br from-amber-200/60 to-fuchsia-200/60 rounded-3xl overflow-hidden shadow-lg">
                       <Image
                         src={founder.image}
                         alt={founder.name}
@@ -303,14 +306,14 @@ const FoundersPage = () => {
 
                   {/* Fun Fact */}
                   <motion.div
-                    className="bg-gradient-to-r from-[#f4b75a]/10 to-[#c5d4c1]/10 border border-[#f4b75a]/20 rounded-2xl p-3 sm:p-4"
+                    className="bg-gradient-to-r from-amber-200/40 to-emerald-200/40 border border-amber-300/40 rounded-2xl p-3 sm:p-4"
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.6, delay: 0.7 }}
                     viewport={{ once: true }}
                   >
                     <div className="flex items-start gap-2 sm:gap-3">
-                      <div className="w-6 h-6 sm:w-8 sm:h-8 bg-[#f4b75a] rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                      <div className="w-6 h-6 sm:w-8 sm:h-8 bg-amber-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
                         <FaHeart className="w-3 h-3 sm:w-4 sm:h-4 text-white" />
                       </div>
                       <div>
@@ -326,7 +329,7 @@ const FoundersPage = () => {
 
                   {/* Quote */}
                   <motion.blockquote
-                    className="border-l-4 border-[#9f6b99] pl-4 sm:pl-6 italic text-base sm:text-lg text-[#2a2d34]/90"
+                    className="border-l-4 border-fuchsia-500 pl-4 sm:pl-6 italic text-base sm:text-lg text-[#2a2d34]/90"
                     initial={{ opacity: 0, y: 20 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.6, delay: 0.8 }}
@@ -346,7 +349,7 @@ const FoundersPage = () => {
                     <Button
                       variant="outline"
                       size="sm"
-                      className="border-[#f8845b] text-[#f8845b] hover:bg-[#f8845b] hover:text-white transition-colors"
+                      className="border-amber-500 text-amber-600 hover:bg-amber-500 hover:text-white transition-colors"
                       onClick={() => window.open(founder.linkedin, "_blank")}
                     >
                       <FaLinkedin className="w-4 h-4 mr-2" />
@@ -356,7 +359,7 @@ const FoundersPage = () => {
                     <Button
                       variant="outline"
                       size="sm"
-                      className="border-[#f4b75a] text-[#f4b75a] hover:bg-[#f4b75a] hover:text-white transition-colors"
+                      className="border-fuchsia-500 text-fuchsia-600 hover:bg-fuchsia-500 hover:text-white transition-colors"
                       onClick={() =>
                         window.open(`mailto:${founder.email}`, "_blank")
                       }
@@ -373,7 +376,7 @@ const FoundersPage = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-gradient-to-r from-[#f8845b]/10 to-[#9f6b99]/10">
+      <section className="py-20 bg-gradient-to-r from-amber-100 to-fuchsia-100">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -391,7 +394,7 @@ const FoundersPage = () => {
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button
                 size="lg"
-                className="bg-gradient-to-r from-[#f8845b] to-[#f8845b]/90 text-white hover:from-[#f8845b]/90 hover:to-[#f8845b] shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200 text-lg px-8 py-6"
+                className="bg-gradient-to-r from-amber-500 to-rose-500 text-white hover:from-amber-500/90 hover:to-rose-500/90 shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200 text-lg px-8 py-6"
               >
                 Start Your Free Trial
               </Button>

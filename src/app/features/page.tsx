@@ -26,9 +26,9 @@ const ServicesPage = () => {
         "Share updates, documents, and milestones in one place",
         "Control access permissions so the right people see the right details",
       ],
-      icon: <FaUsers className="text-3xl text-[#f4b75a]" />,
-      color: "bg-[#f4b75a]/20",
-      accent: "text-[#f4b75a]",
+      icon: <FaUsers className="text-3xl text-sky-500" />,
+      color: "bg-sky-100",
+      accent: "text-sky-600",
       image: "/images/profile.png",
       benefits: [
         "Centralized Information",
@@ -47,9 +47,9 @@ const ServicesPage = () => {
         "Set reminders and alerts for important actions",
         "Track completion and progress across the care circle",
       ],
-      icon: <FaClipboardList className="text-3xl text-[#f8845b]" />,
-      color: "bg-[#f8845b]/20",
-      accent: "text-[#f8845b]",
+      icon: <FaClipboardList className="text-3xl text-rose-500" />,
+      color: "bg-rose-100",
+      accent: "text-rose-600",
       image: "/images/task.png",
       benefits: [
         "Task Organization",
@@ -68,9 +68,9 @@ const ServicesPage = () => {
         "Trigger SOS Mode to send urgent alerts to your care circle",
         "Receive quick, reliable support in moments of need",
       ],
-      icon: <FaExclamationTriangle className="text-3xl text-[#9f6b99]" />,
-      color: "bg-[#9f6b99]/20",
-      accent: "text-[#9f6b99]",
+      icon: <FaExclamationTriangle className="text-3xl text-fuchsia-500" />,
+      color: "bg-fuchsia-100",
+      accent: "text-fuchsia-600",
       image: "/images/sos.png",
       benefits: [
         "Community Support",
@@ -89,9 +89,9 @@ const ServicesPage = () => {
         "Complete transactions securely within a trusted environment",
         "Leave reviews and ratings to build community trust",
       ],
-      icon: <FaShoppingCart className="text-3xl text-[#c5d4c1]" />,
-      color: "bg-[#c5d4c1]/20",
-      accent: "text-[#c5d4c1]",
+      icon: <FaShoppingCart className="text-3xl text-emerald-500" />,
+      color: "bg-emerald-100",
+      accent: "text-emerald-600",
       image: "/images/listing.png",
       benefits: [
         "Cost Savings",
@@ -110,9 +110,9 @@ const ServicesPage = () => {
         "Read reviews and ratings from other families",
         "Add your own feedback to guide the community",
       ],
-      icon: <FaSearch className="text-3xl text-[#f4b75a]" />,
-      color: "bg-[#f4b75a]/20",
-      accent: "text-[#f4b75a]",
+      icon: <FaSearch className="text-3xl text-amber-500" />,
+      color: "bg-amber-100",
+      accent: "text-amber-600",
       image: "/images/details.png",
       benefits: [
         "Verified Professionals",
@@ -124,7 +124,7 @@ const ServicesPage = () => {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-white to-blue-50/30">
+    <div className="min-h-screen bg-gradient-to-br from-sky-50 via-rose-50 to-fuchsia-50">
       {/* Hero Section */}
       <section className="pt-20 pb-16 lg:pt-24 lg:pb-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -171,7 +171,7 @@ const ServicesPage = () => {
                 <div className="flex-1 space-y-6">
                   <div className="flex items-center gap-4">
                     <div
-                      className={`w-16 h-16 ${service.color} rounded-2xl flex items-center justify-center border border-gray-200`}
+                      className={`w-16 h-16 ${service.color} rounded-2xl flex items-center justify-center border border-gray-200 shadow-sm`}
                     >
                       {service.icon}
                     </div>
@@ -213,7 +213,7 @@ const ServicesPage = () => {
                       {service.benefits.map((benefit, benefitIndex) => (
                         <span
                           key={benefitIndex}
-                          className={`px-3 py-1 rounded-full text-sm font-medium ${service.color} ${service.accent} border border-gray-200`}
+                          className={`px-3 py-1 rounded-full text-sm font-medium ${service.color} ${service.accent} border border-gray-200 shadow-sm`}
                         >
                           {benefit}
                         </span>
@@ -242,7 +242,7 @@ const ServicesPage = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 lg:py-32 bg-gradient-to-r from-[#f4b75a]/10 to-[#f8845b]/10">
+      <section className="py-20 lg:py-32 bg-gradient-to-r from-amber-100 to-rose-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             className="text-center"
@@ -259,10 +259,10 @@ const ServicesPage = () => {
               provide better care and build stronger support networks.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <button className="btn-primary text-white bg-[#f4b75a] hover:bg-[#f4b75a]/90 px-8 py-4 text-lg font-semibold rounded-xl hover:scale-105 transition-all duration-200">
+              <button className="btn-primary text-white bg-gradient-to-r from-amber-500 to-rose-500 hover:from-amber-500/90 hover:to-rose-500/90 px-8 py-4 text-lg font-semibold rounded-xl hover:scale-105 transition-all duration-200 shadow-lg">
                 Get Started Today
               </button>
-              <button className="btn-secondary border-2 border-[#2a2d34] text-[#2a2d34] hover:bg-[#2a2d34] hover:text-white px-8 py-4 text-lg font-semibold rounded-xl transition-all duration-200">
+              <button className="btn-secondary border-2 border-[#2a2d34] text-[#2a2d34] hover:bg-[#2a2d34] hover:text-white px-8 py-4 text-lg font-semibold rounded-xl transition-all duration-200 shadow-sm">
                 Schedule a Demo
               </button>
             </div>

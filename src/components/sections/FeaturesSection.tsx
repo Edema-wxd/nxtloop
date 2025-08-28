@@ -52,8 +52,9 @@ const FeaturesSection = () => {
   return (
     <section
       id="features"
-      className="py-20 lg:py-32 bg-gradient-to-br from-white to-blue-50/30"
+      className="relative py-20 lg:py-32 bg-gradient-to-br from-white via-rose-50/50 to-sky-50/60 overflow-hidden"
     >
+      <div className="pointer-events-none absolute -top-12 left-1/3 h-64 w-64 rounded-full bg-gradient-to-br from-[#f8845b]/25 via-[#f4b75a]/25 to-[#9f6b99]/25 blur-3xl" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           className="text-center mb-16 lg:mb-20"
@@ -80,14 +81,14 @@ const FeaturesSection = () => {
               transition={{ duration: 0.6, delay: index * 0.1 }}
               viewport={{ once: true }}
             >
-              <Card className="group bg-white border border-gray-100 shadow-sm hover:shadow-xl hover:border-gray-200 transition-all duration-300 hover:-translate-y-2 h-full">
+              <Card className="group bg-white/95 backdrop-blur border border-gray-100 shadow-sm hover:shadow-xl hover:border-gray-200 transition-all duration-300 hover:-translate-y-2 h-full">
                 <CardContent className="p-6 lg:p-8 h-fit">
                   <div
-                    className={`w-14 h-14 lg:w-16 lg:h-16 ${feature.color} rounded-xl lg:rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-200 border border-gray-200`}
+                    className={`w-14 h-14 lg:w-16 lg:h-16 ${feature.color} rounded-xl lg:rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-200 border border-gray-200 bg-gradient-to-br from-white/60 to-transparent`}
                   >
                     {feature.icon}
                   </div>
-                  <h3 className="text-lg lg:text-xl font-semibold text-[#2a2d34] mb-4 group-hover:text-[#f4b75a] transition-colors leading-tight">
+                  <h3 className="text-lg lg:text-xl font-semibold text-[#2a2d34] mb-4 group-hover:text-[#f8845b] transition-colors leading-tight">
                     {feature.title}
                   </h3>
                   <p className="text-[#2a2d34]/80 text-sm lg:text-base leading-relaxed mb-6">

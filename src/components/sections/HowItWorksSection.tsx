@@ -3,7 +3,6 @@
 import { motion } from "framer-motion";
 import { FaUser, FaUsers, FaComments, FaBell } from "react-icons/fa6";
 import { FaShoppingBag, FaTasks } from "react-icons/fa";
-import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 
 const brandColors = [
@@ -122,7 +121,11 @@ const HowItWorksSection = () => {
   ];
 
   return (
-    <section id="how-it-works" className="py-28 bg-white">
+    <section
+      id="how-it-works"
+      className="relative py-28 bg-gradient-to-b from-white via-sky-50/50 to-rose-50/50 overflow-hidden"
+    >
+      <div className="pointer-events-none absolute -top-24 right-1/4 h-72 w-72 rounded-full bg-gradient-to-br from-[#f8845b]/20 via-[#f4b75a]/20 to-[#9f6b99]/20 blur-3xl" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           className="text-center mb-16"
@@ -161,7 +164,7 @@ const HowItWorksSection = () => {
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 viewport={{ once: true }}
               >
-                <Card className="group bg-white border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300 h-full">
+                <Card className="group bg-white/95 backdrop-blur border border-gray-100 shadow-sm hover:shadow-md transition-all duration-300 h-full">
                   <CardContent className="p-6 text-center h-full flex flex-col">
                     <div className="w-16 h-16 bg-[#f4b75a]/20 rounded-full flex items-center justify-center mb-4 mx-auto group-hover:scale-110 transition-transform">
                       <span className="text-2xl font-bold text-[#f4b75a]">
@@ -209,6 +212,20 @@ const HowItWorksSection = () => {
               className="absolute left-0 top-0"
               preserveAspectRatio="none"
             >
+              <defs>
+                <linearGradient
+                  id="hiwGradient"
+                  x1="0"
+                  y1="0"
+                  x2="1000"
+                  y2="0"
+                  gradientUnits="userSpaceOnUse"
+                >
+                  <stop offset="0%" stopColor="#f8845b" />
+                  <stop offset="50%" stopColor="#f4b75a" />
+                  <stop offset="100%" stopColor="#9f6b99" />
+                </linearGradient>
+              </defs>
               <motion.path
                 d={`
                   M 0 130
@@ -218,7 +235,7 @@ const HowItWorksSection = () => {
                   Q 700 260, 800 130
                   Q 900 0, 1000 130
                 `}
-                stroke="#f4b75a"
+                stroke="url(#hiwGradient)"
                 strokeWidth="5"
                 fill="none"
                 initial={{ pathLength: 0 }}
@@ -359,7 +376,7 @@ const HowItWorksSection = () => {
                 transition={{ duration: 0.6, delay: index * 0.1 }}
                 viewport={{ once: true }}
               >
-                <Card className="group bg-white border border-gray-100 shadow-sm hover:shadow-lg hover:border-[#f4b75a]/20 transition-all duration-300 h-full">
+                <Card className="group bg-white/95 backdrop-blur border border-gray-100 shadow-sm hover:shadow-lg hover:border-[#f4b75a]/20 transition-all duration-300 h-full">
                   <CardContent className="p-6 h-full flex flex-col">
                     <div className="flex items-center space-x-4 mb-4">
                       <div

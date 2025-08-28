@@ -5,11 +5,11 @@ import { Button } from "@/components/ui/button";
 
 const CTASection = () => {
   return (
-    <section className="py-20 bg-white">
+    <section className="py-20 bg-gradient-to-br from-white via-sky-50/40 to-rose-50/40">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Dark section inspired by mobile app */}
         <motion.div
-          className="bg-[#2a2d34] rounded-2xl p-12 text-center mb-8"
+          className="bg-gradient-to-br from-[#2a2d34] via-[#1f2228] to-[#2a2d34] rounded-2xl p-12 text-center mb-8 ring-1 ring-white/5"
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
@@ -31,7 +31,7 @@ const CTASection = () => {
           >
             <Button
               size="lg"
-              className="bg-[#f8845b] text-white hover:bg-[#f8845b]/90"
+              className="bg-gradient-to-r from-[#f8845b] via-[#f4b75a] to-[#9f6b99] text-white hover:opacity-90"
             >
               Join the waitlist
             </Button>
@@ -40,7 +40,7 @@ const CTASection = () => {
               variant="outline"
               onClick={() => {
                 window.location.href = "#features";
-              }}  
+              }}
               className="border-white text-black hover:bg-white hover:text-[#2a2d34]"
             >
               Explore Features

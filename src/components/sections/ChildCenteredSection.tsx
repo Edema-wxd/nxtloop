@@ -13,7 +13,8 @@ const ChildCenteredSection = () => {
   ];
 
   return (
-    <section className="py-20 bg-white">
+    <section className="relative py-20 bg-gradient-to-br from-white via-amber-50/50 to-rose-50/50 overflow-hidden">
+      <div className="pointer-events-none absolute -top-16 -left-20 h-56 w-56 rounded-full bg-gradient-to-br from-[#f4b75a]/30 via-[#c5d4c1]/30 to-[#9f6b99]/30 blur-3xl" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <motion.div
@@ -42,7 +43,7 @@ const ChildCenteredSection = () => {
                   whileHover={{ x: 10 }}
                 >
                   <div className="flex items-start w-full max-w-xs sm:max-w-none">
-                    <div className="w-6 h-6 bg-[#c5d4c1] rounded-full flex items-center justify-center mt-1 flex-shrink-0">
+                    <div className="w-6 h-6 rounded-full flex items-center justify-center mt-1 flex-shrink-0 bg-gradient-to-br from-[#c5d4c1] via-emerald-300 to-[#c5d4c1]">
                       <span className="text-[#2a2d34] text-sm font-bold">
                         <FaCheck />
                       </span>
@@ -60,14 +61,18 @@ const ChildCenteredSection = () => {
             transition={{ duration: 0.8 }}
             viewport={{ once: true }}
           >
-            <Image
-              src="/images/profile.png"
-              alt="Child Centered"
-              width={402}
-              height={714}
-              className="object-contain rounded-3xl w-full h-auto max-h-[714px] aspect-[402/714]"
-              priority
-            />
+            <div className="p-1 rounded-[28px] bg-gradient-to-br from-[#f8845b] via-[#f4b75a] to-[#9f6b99]">
+              <div className="rounded-[24px] bg-white">
+                <Image
+                  src="/images/profile.png"
+                  alt="Child Centered"
+                  width={402}
+                  height={714}
+                  className="object-contain rounded-3xl w-full h-auto max-h-[714px] aspect-[402/714]"
+                  priority
+                />
+              </div>
+            </div>
           </motion.div>
         </div>
       </div>

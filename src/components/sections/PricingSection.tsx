@@ -60,7 +60,11 @@ const PricingSection = () => {
   ];
 
   return (
-    <section id="pricing" className="py-20 bg-white">
+    <section
+      id="pricing"
+      className="relative py-20 bg-gradient-to-b from-white via-amber-50/40 to-sky-50/50 overflow-hidden"
+    >
+      <div className="pointer-events-none absolute -bottom-24 right-10 h-64 w-64 rounded-full bg-gradient-to-br from-[#f8845b]/20 via-[#f4b75a]/20 to-[#9f6b99]/20 blur-3xl" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           className="text-center mb-16"
@@ -87,7 +91,7 @@ const PricingSection = () => {
               viewport={{ once: true }}
             >
               <Card
-                className={`relative bg-white border-2 ${
+                className={`relative bg-white/95 backdrop-blur border-2 ${
                   plan.color
                 } shadow-sm hover:shadow-md transition-all duration-300 ${
                   plan.featured ? "ring-2 ring-[#f8845b] scale-105" : ""
@@ -95,7 +99,7 @@ const PricingSection = () => {
               >
                 {plan.featured && (
                   <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
-                    <Badge className="bg-[#f8845b] text-white px-4 py-2">
+                    <Badge className="bg-gradient-to-r from-[#f8845b] via-[#f4b75a] to-[#9f6b99] text-white px-4 py-2">
                       Most Popular
                     </Badge>
                   </div>
@@ -130,7 +134,7 @@ const PricingSection = () => {
                         key={featureIndex}
                         className="flex items-start space-x-3"
                       >
-                        <div className="w-5 h-5 bg-[#c5d4c1] rounded-full flex items-center justify-center mt-0.5">
+                        <div className="w-5 h-5 rounded-full flex items-center justify-center mt-0.5 bg-gradient-to-br from-[#c5d4c1] via-emerald-300 to-[#c5d4c1]">
                           <span className="text-[#2a2d34] text-xs">✓</span>
                         </div>
                         <span className="text-[#2a2d34]/80 text-sm leading-relaxed">
@@ -143,8 +147,8 @@ const PricingSection = () => {
                     variant={plan.variant}
                     className={`w-full ${
                       plan.variant === "outline"
-                        ? "border-[#2a2d34] text-[#2a2d34] hover:bg-[#2a2d34] hover:text-white"
-                        : "bg-[#f8845b] text-white hover:bg-[#f8845b]/90"
+                        ? "border-[#2a2d34] text-[#2a2d34] hover:bg-gradient-to-r hover:from-[#f8845b] hover:via-[#f4b75a] hover:to-[#9f6b99] hover:text-white"
+                        : "bg-gradient-to-r from-[#f8845b] via-[#f4b75a] to-[#9f6b99] text-white hover:opacity-90"
                     }`}
                   >
                     {plan.cta}
